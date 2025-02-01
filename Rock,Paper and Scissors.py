@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 def game():
     while True:
         user_choice = input("Enter a choice (rock, paper, scissors): ").lower()
